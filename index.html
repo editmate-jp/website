@@ -1,0 +1,402 @@
+<!doctype html>
+<!--
+  株式会社Editmate コーポレートサイト
+  問い合わせフォームの送信先は Web3Forms に設定済み。2026-11-30。
+  privacy.html に記載している各種お求めの窓口もこのフォームなので、
+  受信できる状態を保つこと。詳しくは README.md の「問い合わせフォーム」。
+  本文の途中に挟んであるHTMLコメントは、日本語の段落でソースの改行が
+  半角スペースとして描画されるのを防ぐためのものです。消すと字間が空きます。
+-->
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>株式会社Editmate｜ITを味方に、人生を豊かに</title>
+<meta name="description" content="株式会社Editmateは、FDE（Forward Deployed Engineer）としてお客様の業務のなかに入ります。Salesforceを中心に各種SaaSを組み合わせ、AIエージェントが最大限に力を出せる環境を創り、定着と活用まで担当します。">
+
+<link rel="canonical" href="https://editmate.jp/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="株式会社Editmate">
+<meta property="og:title" content="株式会社Editmate｜ITを味方に、人生を豊かに">
+<meta property="og:description" content="Salesforceを中心に各種SaaSを組み合わせ、AIエージェントが力を出せる環境を創ります。FDEが業務のなかに入り、定着と活用まで担当します。">
+<meta property="og:url" content="https://editmate.jp/">
+<meta property="og:image" content="https://editmate.jp/assets/ogp.png">
+<meta property="og:locale" content="ja_JP">
+<meta name="twitter:card" content="summary_large_image">
+
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="assets/apple-touch-icon.png">
+<meta name="theme-color" content="#0C2227">
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600&family=Zen+Kaku+Gothic+New:wght@400;500;700&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "株式会社Editmate",
+  "alternateName": "Editmate Inc.",
+  "url": "https://editmate.jp/",
+  "logo": "https://editmate.jp/assets/ogp.png",
+  "description": "FDE（Forward Deployed Engineer）として顧客の業務のなかに入り、Salesforceを中心に各種SaaSを組み合わせて、AIエージェントが活きる環境の構築・定着・活用支援を行う会社。",
+  "foundingDate": "2026-07-17",
+  "address": {
+    "@type": "PostalAddress",
+    "addressCountry": "JP",
+    "addressRegion": "東京都",
+    "addressLocality": "墨田区"
+  }
+}
+</script>
+</head>
+
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="./" aria-label="株式会社Editmate ホーム">
+      <img src="assets/logo.svg" alt="Editmate" width="157" height="29">
+    </a>
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="siteNav">メニュー</button>
+    <nav class="site-nav" id="siteNav" aria-label="サイト内">
+      <a href="#business">事業</a>
+      <a href="#philosophy">理念</a>
+      <a href="#company">会社概要</a>
+      <a class="btn btn-sm" href="#contact"><span class="dot" aria-hidden="true"></span>お問い合わせ</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main">
+
+  <!-- ヒーロー -->
+  <section class="hero">
+    <img class="hero-mark" src="assets/mark.svg" alt="" aria-hidden="true">
+    <div class="wrap">
+      <p class="eyebrow name">株式会社Editmate</p>
+      <h1>ITを味方に<br>人生を豊かに</h1>
+      <p class="lead">
+        Salesforceを中心に、各種SaaSを組み合わせて、AIエージェントが最大限に力を発揮できる環境を創ります。<br><!--
+        -->お客様の業務のなかに入り込み、戦友となり、新しい景色が見えるまで一緒に登り続けます。
+      </p>
+      <div class="hero-actions">
+        <a class="btn" href="#contact"><span class="dot" aria-hidden="true"></span>お問い合わせ</a>
+        <a class="btn btn-ghost" href="#business"><span class="dot" aria-hidden="true"></span>事業を見る</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- 事業 -->
+  <section id="business" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">事業</p>
+        <h2>FDE（Forward Deployed Engineer）</h2>
+        <p class="lead">
+          FDEとは、お客様の業務の現場に入り込んで、使われている様子を見ながら創り、改善していくエンジニアです。<br><!--
+          -->もともとは Palantir というアメリカのソフトウェア企業が置いた役割ですが、現在はAIを扱う多くの企業にも広がりました。<br><!--
+          -->業務を理解する力と、動くものを創る力の両方が必要なため、単なるコンサルティングともシステム開発とも違う職種として語られます。
+        </p>
+      </div>
+
+      <div class="cards">
+        <article class="card">
+          <p class="card-no">01 — Build</p>
+          <h3>AIエージェントが働ける環境を創る</h3>
+          <p>
+            単体の業務だけでなく、事業を理解したうえで、必要なSaaSを組み合わせて、<!--
+            -->AIエージェントが最大限に力を発揮できる環境を創ります。<!--
+            -->また、創っていく時もAIエージェントネイティブで構築していくことで、<!--
+            -->運用保守性を高め、高速のPDCAを可能にします。
+          </p>
+          <ul>
+            <li>業務を整理し、各種SaaSを選定・設計</li>
+            <li>AIエージェントネイティブで構築</li>
+            <li>創って終わりではなく、継続的に高速で改善</li>
+          </ul>
+        </article>
+
+        <article class="card">
+          <p class="card-no">02 — Drive</p>
+          <h3>バランスをとりつつ前進させる</h3>
+          <p>
+            DX/AXは山登りです。<!--
+            -->他社よりも高い山に登れている状態こそがDX/AXを達成できている状態になります。<!--
+            -->当社は、「あるべき」と「とはいえ」、「ヒト」と「コト」のバランスを取りつつ、<!--
+            -->着実に貴社を推し進めます。
+          </p>
+          <ul>
+            <li>あるべきだけでなく「とはいえ」を大切にする</li>
+            <li>ヒトの想いを引き出し、伴走する</li>
+            <li>進めるべき物事を着実に進める</li>
+          </ul>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- 理念 -->
+  <section id="philosophy" class="dark">
+    <div class="wrap">
+      <div class="section-head">
+        <!-- 「一生懸命愛される」は下の credo に出てくるので、見出しには置かない。
+             セクションの見出しが無くなると目次が崩れるので、ラベルを h2 にしてある -->
+        <h2 class="eyebrow">理念</h2>
+        <p class="lead">
+          私たちが、なぜ働き、どういう存在になり、何を得て、どう生きていきたいのかを、言葉にしたものです。
+        </p>
+      </div>
+
+      <div class="credo">
+        <div class="credo-row">
+          <p class="credo-k"><em>Ignite</em><span>なぜ働くか</span></p>
+          <p class="credo-v">まだ見ぬ景色と出会いたい</p>
+        </div>
+        <div class="credo-row">
+          <p class="credo-k"><em>Wish</em><span>どうありたいか</span></p>
+          <p class="credo-v">人生を豊かにする戦友でありたい</p>
+        </div>
+        <div class="credo-row">
+          <p class="credo-k"><em>Goal</em><span>何を得たいか</span></p>
+          <p class="credo-v">最高の景色で、最高の戦友と、最高の宴を</p>
+        </div>
+        <!-- 五箇条は「一生懸命愛される」の中身なので、同じ行の同じ列に入れて、
+             あいだに線を引かない -->
+        <div class="credo-row">
+          <p class="credo-k"><em>Philosophy</em><span>どう生きるか</span></p>
+          <div>
+            <p class="credo-v">一生懸命愛される</p>
+            <dl class="gokajo">
+              <div><dt>愛されるために其ノ壱</dt><dd>全力で楽しむ！楽しませる！</dd></div>
+              <div><dt>愛されるために其ノ弐</dt><dd>何よりも成果にこだわる！</dd></div>
+              <div><dt>愛されるために其ノ参</dt><dd>自律して自立する！</dd></div>
+              <div><dt>愛されるために其ノ肆</dt><dd>いかなる時でも「よしな」に！</dd></div>
+              <div><dt>愛されるために其ノ伍</dt><dd>とにかく信じて愛する！</dd></div>
+            </dl>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- 会社概要 -->
+  <section id="company">
+    <div class="wrap">
+      <div class="section-head">
+        <!-- 見出しを置かないので、理念と同じくラベルを h2 にして目次を保つ -->
+        <h2 class="eyebrow">会社概要</h2>
+      </div>
+
+      <div class="facts">
+        <dl>
+          <div><dt>社名</dt><dd>株式会社Editmate</dd></div>
+          <div><dt>設立</dt><dd>2026年7月17日</dd></div>
+          <div><dt>代表者</dt><dd>代表取締役　柳町 悠太</dd></div>
+          <div><dt>所在地</dt><dd>東京都墨田区</dd></div>
+          <div><dt>事業内容</dt><dd>FDE（Forward Deployed Engineer）による業務改善支援<br>Salesforceを中心としたSaaS環境の構築・定着・活用支援</dd></div>
+        </dl>
+      </div>
+    </div>
+  </section>
+
+  <!-- お問い合わせ -->
+  <section id="contact" class="band">
+    <div class="wrap">
+      <div class="section-head">
+        <p class="eyebrow">お問い合わせ</p>
+        <h2>まずは、<span class="nb">気軽にお声がけください</span></h2>
+      </div>
+
+      <div class="contact-box">
+        <p>
+          業務の相談、Salesforceの導入や改善、協業のご提案、採用についてのご連絡など、内容は問いません。<!--
+          -->いまある困りごとの段階でも大丈夫です。まずはそのままお聞かせください。
+        </p>
+        <!--
+          送信先は Web3Forms。access_key は公開前提の仕様なので、ここに書いてあって問題ない
+          （公式FAQ「Access key is public.」）。拾われても、届く先はこちらのメールアドレスだけ。
+          別のサービスに替えるときは action を差し替え、access_key の行を外す。
+        -->
+        <form class="form" id="contactForm" method="POST" action="https://api.web3forms.com/submit">
+          <input type="hidden" name="access_key" value="26805a88-565f-4855-8d3a-fa9196a6a7b3">
+          <!-- 通知メールの件名と差出人名。入れないと既定の文言（Notifications）になり、受信箱で見分けられない -->
+          <input type="hidden" name="subject" value="editmate.jp お問い合わせ">
+          <input type="hidden" name="from_name" value="editmate.jp">
+
+          <!-- 迷惑メール対策のハニーポット。画面には出ない。埋まっていたら機械による送信として弾かれる。
+               Web3Forms が解釈するのは name="botcheck" の checkbox だけで、名前や型を変えると効かない。
+               別のサービスに替えるときは、替え先の作法に合わせて書き直す（Formspree なら _gotcha） -->
+          <div class="hp" aria-hidden="true">
+            <input type="checkbox" name="botcheck" style="display: none;" tabindex="-1">
+          </div>
+
+          <div class="field">
+            <label for="f-name">お名前 <span class="req">必須</span></label>
+            <input id="f-name" name="name" type="text" required autocomplete="name">
+          </div>
+
+          <div class="field">
+            <label for="f-company">会社名</label>
+            <input id="f-company" name="company" type="text" autocomplete="organization">
+          </div>
+
+          <div class="field">
+            <label for="f-email">メールアドレス <span class="req">必須</span></label>
+            <input id="f-email" name="email" type="email" required autocomplete="email">
+          </div>
+
+          <div class="field">
+            <label for="f-topic">ご用件</label>
+            <select id="f-topic" name="topic">
+              <option>事業のご相談</option>
+              <option>Salesforceの導入・改善</option>
+              <option>協業のご提案</option>
+              <option>採用について</option>
+              <option>その他</option>
+            </select>
+          </div>
+
+          <div class="field">
+            <label for="f-body">お問い合わせ内容 <span class="req">必須</span></label>
+            <textarea id="f-body" name="message" rows="6" required></textarea>
+          </div>
+
+          <div class="field check">
+            <label for="f-agree">
+              <input id="f-agree" name="agree" type="checkbox" required value="同意する">
+              <span><a href="privacy.html">プライバシーポリシー</a>に同意する <span class="req">必須</span></span>
+            </label>
+          </div>
+
+          <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+
+          <button class="btn" type="submit" id="formSubmit">
+            <span class="dot" aria-hidden="true"></span>送信する
+          </button>
+        </form>
+
+        <p class="note">
+          いただいた内容には、通常2営業日以内にご返信します。<!--
+          -->返信が届かない場合は、迷惑メールフォルダもご確認ください。
+        </p>
+      </div>
+    </div>
+  </section>
+
+
+  <!-- ブランド -->
+  <section id="brand">
+    <div class="wrap">
+      <div class="section-head">
+        <h2 class="eyebrow">ブランド</h2>
+      </div>
+
+      <div class="brand-box">
+        <!-- 二人の下にロゴタイプを置いた縦組み。brand/logotype/ の既製の組みをそのまま使うので、
+             二人とロゴタイプの比率とあきは、ブランド側で決めた値のまま崩れない -->
+        <img class="brand-stack" src="assets/edi-and-mate-stack.svg" alt="Edi &amp; Mate"
+             width="258" height="202">
+        <div class="brand-text">
+          <p>
+            <b>エディ &amp; メイト（Edi &amp; Mate）</b>は、<!--
+            -->株式会社Editmateがお客様のより近くに立つときの名前で、<!--
+            -->ツキノワグマのエディとヒヨコのメイトです。
+          </p>
+          <p>
+            ITの進化をAIが加速させている現代において、その活用を全力で支援する一方で、<!--
+            -->オフラインでの繋がりも大切にしていきたいです。
+          </p>
+          <p>
+            そういった「場創り」を行っていく中で、少しずつ彼らに活躍していってもらいます。
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <div>
+      <img class="fl" src="assets/logo-reverse.svg" alt="Editmate" width="157" height="29">
+    </div>
+    <nav aria-label="フッター">
+      <a href="#business">事業</a>
+      <a href="#philosophy">理念</a>
+      <a href="#company">会社概要</a>
+      <a href="#contact">お問い合わせ</a>
+      <a href="#brand">ブランド</a>
+      <a href="privacy.html">プライバシーポリシー</a>
+    </nav>
+    <p class="copy">© 2026 Editmate Inc.</p>
+  </div>
+</footer>
+
+<script>
+  (function () {
+    var t = document.getElementById('navToggle');
+    var n = document.getElementById('siteNav');
+    if (!t || !n) return;
+    t.addEventListener('click', function () {
+      var open = n.classList.toggle('open');
+      t.setAttribute('aria-expanded', open ? 'true' : 'false');
+    });
+    n.addEventListener('click', function (e) {
+      if (e.target.tagName === 'A') {
+        n.classList.remove('open');
+        t.setAttribute('aria-expanded', 'false');
+      }
+    });
+  })();
+
+  // 問い合わせフォームの送信。
+  // 必須項目の検証はブラウザに任せ（submit は検証を通ったときだけ発火する）、
+  // ここでは画面遷移せずに送って、結果をその場に出す。
+  // JavaScript が無効でも、通常のPOSTとして送信サービス側に飛ぶ。
+  (function () {
+    var f = document.getElementById('contactForm');
+    var msg = document.getElementById('formMsg');
+    var btn = document.getElementById('formSubmit');
+    if (!f || !msg || !btn) return;
+
+    function show(text, kind) {
+      msg.textContent = text;
+      msg.className = 'form-msg' + (kind ? ' is-' + kind : '');
+    }
+
+    f.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      if (f.getAttribute('action').indexOf('FORM_ENDPOINT') !== -1) {
+        show('送信先がまだ設定されていません。サイトの管理者にお知らせください。', 'err');
+        return;
+      }
+
+      btn.disabled = true;
+      show('送信しています…', '');
+
+      fetch(f.getAttribute('action'), {
+        method: 'POST',
+        body: new FormData(f),
+        headers: { 'Accept': 'application/json' }
+      }).then(function (res) {
+        if (!res.ok) throw new Error(res.status);
+        f.reset();
+        show('送信しました。2営業日以内にご返信します。', 'ok');
+      }).catch(function () {
+        show('送信できませんでした。時間をおいて、もう一度お試しください。', 'err');
+      }).then(function () {
+        btn.disabled = false;
+      });
+    });
+  })();
+</script>
+</body>
+</html>
