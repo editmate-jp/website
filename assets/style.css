@@ -299,19 +299,20 @@ section { padding-block: clamp(64px, 9vw, 108px); }
   margin-top: 40px; background: #fff; border: 1px solid var(--line); border-radius: var(--radius);
   padding: clamp(28px, 4vw, 44px);
 }
-.contact-box > p { margin: 0 0 22px; font-size: 14.5px; line-height: 2.05; color: var(--muted); }
+/* 導入文と注記。フォームと同じ560pxで止めて、左の縦のラインを揃える。
+   日本語は1行40字前後が読みやすく、止めないと箱の幅いっぱい（50字超）になる */
+.contact-box > p { margin: 0 0 22px; font-size: 14.5px; line-height: 2.05; color: var(--muted); max-width: 560px; }
 .contact-box .note { margin: 22px 0 0; font-size: 13px; }
 
 /* ---------- 問い合わせフォーム ---------- */
 
-.form { display: grid; gap: 18px; margin-top: 26px; }
-@media (min-width: 680px) {
-  /* 1行目 お名前｜会社名　2行目 メール｜ご用件　3行目以降は全幅
-     .hp は1番目の子なので、数えるときの基準がひとつずれる */
-  .form { grid-template-columns: 1fr 1fr; }
-  .form .field:nth-child(6),            /* お問い合わせ内容 */
-  .form .check, .form .form-msg, .form button { grid-column: 1 / -1; }
-}
+/* 項目は全部1列。幅は section-head と同じ 560px で止める。
+   止めないと、広い画面で入力欄が800px近くまで伸びて、1行の視線移動が長くなる。
+
+   以前は680px以上で2列にしていたが、どれを全幅にするかを :nth-child で
+   数えていたため、hidden項目を足したときに対象が2つずれて崩れていた。
+   また2列に戻すなら、数えるのではなく対象にクラスを付けて指定すること。 */
+.form { display: grid; gap: 18px; margin-top: 26px; max-width: 560px; }
 
 .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
 
